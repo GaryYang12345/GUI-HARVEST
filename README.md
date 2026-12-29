@@ -1,6 +1,6 @@
 # GUI-HARVEST
 
-![ICLR 2027](https://img.shields.io/badge/ICLR-2027-2F80ED)
+![ICLR 2027](https://img.shields.io/badge/ICLR-2027-2F80ED) [![arXiv](https://img.shields.io/badge/arXiv-2610.00948-b31b1b)](https://arxiv.org/abs/2610.00948)
 
 > 🎉 We're excited to share that **GUI-HARVEST** has been accepted to **ICLR 2027**!
 
