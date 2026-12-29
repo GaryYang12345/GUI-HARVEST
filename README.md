@@ -1,6 +1,6 @@
 # GUI-HARVEST
 
-![ICLR 2027](https://img.shields.io/badge/ICLR-2027-2F80ED) [![arXiv](https://img.shields.io/badge/arXiv-2610.00948-b31b1b)](https://arxiv.org/abs/2610.00948)
+![ICLR 2027](https://img.shields.io/badge/ICLR-2027-2F80ED) [![arXiv](https://img.shields.io/badge/arXiv-2610.00948-b31b1b)](https://arxiv.org/abs/2610.00948) [![Hugging Face Papers](https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?logo=huggingface)](https://huggingface.co/papers/2610.00948)
 
 > 🎉 We're excited to share that **GUI-HARVEST** has been accepted to **ICLR 2027**!
 
@@ -152,3 +152,18 @@ python -m unittest discover -s tests -v
 ```
 
 More: `docs/METHOD.md`, `docs/CONFIGURATION.md`, `docs/ADAPTERS.md`.
+
+## Citation
+
+```bibtex
+@misc{yang2026guiharvest,
+  title         = {{GUI-HARVEST}: Self-Improving {GUI} Agents through Evidence-Driven Harness Evolution},
+  author        = {Yang, Geyi and Qu, Zikun and Li, Xiang and Wang, Zhiyong and Zhang, Min and Zeng, Shipei and Dai, Zhongxiang},
+  year          = {2026},
+  eprint        = {2610.00948},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2610.00948},
+  url           = {https://arxiv.org/abs/2610.00948}
+}
+```
