@@ -1,16 +1,16 @@
 # GUI-HARVEST
 
-**Accepted at ICLR 2027.**
+![ICLR 2027](https://img.shields.io/badge/ICLR-2027-2F80ED)
 
-GUI-HARVEST automatically improves the executable harness around a frozen
-GUI-capable model. It learns from repeated GUI rollouts, discovers recurring
-behavior failures, edits harness source, and promotes or rolls back each edit
-with fixed score and behavior gates.
+> 🎉 We're excited to share that **GUI-HARVEST** has been accepted to **ICLR 2027**!
 
-The optimized object is the **harness**: prompts, context construction, memory,
-action/tool interfaces, control flow, verification, recovery, and termination.
-Model weights, benchmark tasks, evaluators, environments, and resource limits
-stay frozen.
+This repository contains the official implementation of **GUI-HARVEST**, a
+framework for automatically improving the executable harness of a GUI agent
+while keeping its underlying model frozen.
+
+GUI-HARVEST analyzes repeated GUI rollouts to identify recurring failures and
+propose targeted edits to prompts, memory, tool interfaces, or execution logic.
+It keeps an edit only when it passes fixed performance and behavior checks.
 
 ![GUI-HARVEST overview](assets/gui-harvest-overview.png)
 
