@@ -1,5 +1,7 @@
 # GUI-HARVEST
 
+**Accepted at ICLR 2027.**
+
 GUI-HARVEST automatically improves the executable harness around a frozen
 GUI-capable model. It learns from repeated GUI rollouts, discovers recurring
 behavior failures, edits harness source, and promotes or rolls back each edit
